@@ -1,0 +1,7 @@
+POST http://localhost:8081/books
+Content-Type: application/json
+
+{
+  "title": "Java의 정석",
+  "author": "남궁성"
+}

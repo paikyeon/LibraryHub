@@ -1,0 +1,7 @@
+POST
+http://localhost:8081/users/register
+
+{
+  "username": "admin",
+  "password": "1234"
+}

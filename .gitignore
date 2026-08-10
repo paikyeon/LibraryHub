@@ -1,0 +1,20 @@
+# Environment-specific settings
+.env
+.env.*
+!.env.example
+
+# IDE and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Build artifacts and dependency caches
+**/.gradle/
+**/.gradle-*/
+**/build/
+**/node_modules/
+**/dist/
+
+# Local backups and archives
+*.zip
